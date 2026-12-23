@@ -1,4 +1,4 @@
-# Sewago – Vehicle Rental (Feature 1 - Catalogue display and filteration)
+# Sewago – Vehicle Rental (Feature 1 - Catalogue Display and Search)
 
 ## Requirements
 - XAMPP (PHP 8.1+ and MySQL)
